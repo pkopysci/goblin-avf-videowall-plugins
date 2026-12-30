@@ -1,0 +1,131 @@
+﻿{
+  "Sources": [
+    {
+      "Id": "1",
+      "Input": 1,
+      "Tags": []
+    },
+    {
+      "Id": "2",
+      "Input": 2,
+      "Tags": []
+    },
+    {
+      "Id": "3",
+      "Input": 3,
+      "Tags": []
+    },
+    {
+      "Id": "4",
+      "Input": 4,
+      "Tags": []
+    },
+    {
+      "Id": "5",
+      "Input": 5,
+      "Tags": []
+    },
+    {
+      "Id": "6",
+      "Input": 6,
+      "Tags": []
+    }
+  ],
+  "Canvases": [
+    {
+      "Id": "canv01",
+      "StartupLayoutId": "3",
+      "MaxHeight": 2,
+      "MaxWidth": 2,
+      "HardwareOutput": 1,
+      "Layouts": [
+        {
+          "Id":"3",
+          "Label":"Full Screen",
+          "Icon": "fullscreen",
+          "Width": 1,
+          "Height": 1,
+          "Cells": [
+            {
+              "Id":"1",
+              "Label": "Full Screen",
+              "Icon":"fullscreen",
+              "xPosition": 1,
+              "yPosition": 1,
+              "Tags":[]
+            }
+          ],
+          "Tags":[]
+        },
+        {
+          "Id":"5",
+          "Label":"Side By Side",
+          "Icon": "sidebyside",
+          "Width": 2,
+          "Height": 1,
+          "Cells": [
+            {
+              "Id":"1",
+              "Label": "left",
+              "Icon":"left",
+              "xPosition": 1,
+              "yPosition": 1,
+              "Tags":[]
+            },
+            {
+              "Id":"2",
+              "Label": "Right",
+              "Icon":"right",
+              "xPosition": 2,
+              "yPosition": 1,
+              "Tags":[]
+            }
+          ],
+          "Tags":[]
+        },
+        {
+          "Id":"2",
+          "Label":"Quad View",
+          "Icon": "quadview",
+          "Width": 2,
+          "Height": 2,
+          "Cells": [
+            {
+              "Id":"1",
+              "Label": "Top Left",
+              "Icon":"topleft",
+              "xPosition": 1,
+              "yPosition": 1,
+              "Tags":[]
+            },
+            {
+              "Id":"2",
+              "Label": "Top Right",
+              "Icon":"topright",
+              "xPosition": 2,
+              "yPosition": 1,
+              "Tags":[]
+            },
+            {
+              "Id":"3",
+              "Label": "Bottom Left",
+              "Icon":"bottomleft",
+              "xPosition": 1,
+              "yPosition": 2,
+              "Tags":[]
+            },
+            {
+              "Id":"4",
+              "Label": "Bottom Right",
+              "Icon":"bottomright",
+              "xPosition": 2,
+              "yPosition": 2,
+              "Tags":[]
+            }
+          ],
+          "Tags":[]
+        }
+      ]
+    }
+  ]
+}

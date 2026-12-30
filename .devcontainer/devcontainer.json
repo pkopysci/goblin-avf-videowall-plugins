@@ -1,0 +1,28 @@
+{
+  "name": ".NET 8 Dev Container",
+  "build": {
+    "dockerfile": "Dockerfile" 
+  },
+
+  "containerEnv": {
+    "NUGET_PACKAGES": "/nuget/packages"
+  },
+
+  "mounts": [
+    "source=nuget-packages,target=/nuget/packages,type=volume"
+  ],
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-dotnettools.csharp"
+      ],
+      "settings": {
+        "dotnet.preferCSharpExtension": true
+      }
+    }
+  },
+
+  "postCreateCommand": "dotnet restore",
+  "remoteUser": "vscode"
+}
